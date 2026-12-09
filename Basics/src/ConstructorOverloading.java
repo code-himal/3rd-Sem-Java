@@ -1,8 +1,6 @@
 public class ConstructorOverloading {
     public static void main(String[] args) {
         Student s = new Student(12,"himal","bkt");
-        s.roll=66;
-        s.name="himaliii";
         s.display();
     }
 }
@@ -30,5 +28,6 @@ public class ConstructorOverloading {
             System.out.println("--------------------------------");
         }
     }
+
 
 
